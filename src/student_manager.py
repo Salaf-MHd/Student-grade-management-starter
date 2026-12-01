@@ -1,7 +1,9 @@
 """Core logic for the Student Grade Management application."""
 
 
-class StudentManager:
+class StudentManager: 
+    #  Manages student records , marks and academic performances.
+    
     """Store student marks and calculate averages and letter grades."""
 
     def __init__(self):
